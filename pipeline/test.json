@@ -17,7 +17,7 @@
 				"typeProperties": {
 					"source": {
 						"type": "PostgreSqlV2Source",
-						"query": "select * from public.patients",
+						"query": "select * from public.doctors",
 						"queryTimeout": "02:00:00"
 					},
 					"sink": {
