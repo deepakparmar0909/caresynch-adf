@@ -1,0 +1,42 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "caresynchadf"
+		},
+		"AzureDataLakeStorage1_properties_typeProperties_url": {
+			"value": "https://caresynchadls.dfs.core.windows.net/"
+		},
+		"AzureKeyVault1_properties_typeProperties_baseUrl": {
+			"value": "https://caresynchKV.vault.azure.net/"
+		},
+		"LS_PostgreSql_properties_typeProperties_server": {
+			"value": "ep-calm-dawn-bi2qyd7l-pooler.c-5.ap-southeast-1.aws.neon.tech"
+		},
+		"LS_PostgreSql_properties_typeProperties_database": {
+			"value": "neondb"
+		},
+		"LS_PostgreSql_properties_typeProperties_username": {
+			"value": "neondb_owner"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_server": {
+			"value": "caresynch.database.windows.net"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_database": {
+			"value": "free-sql-db-2421236"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_userName": {
+			"value": "caresynchdb"
+		},
+		"LS_Databricks_properties_typeProperties_existingClusterId": {
+			"value": "1201-120052-wrfvl5nf"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
