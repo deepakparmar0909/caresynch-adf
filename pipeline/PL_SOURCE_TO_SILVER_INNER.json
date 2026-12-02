@@ -308,7 +308,7 @@
 							"typeProperties": {
 								"variableName": "watermark_value",
 								"value": {
-									"value": "@activity('Read table details').output.firstRow.watermark_value",
+									"value": "@activity('Watermark Checking').output.firstRow.watermark_value",
 									"type": "Expression"
 								}
 							}
@@ -374,7 +374,7 @@
 			},
 			"adf_run_id": {
 				"type": "string",
-				"defaultValue": "a3"
+				"defaultValue": "a6"
 			}
 		},
 		"variables": {

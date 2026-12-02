@@ -48,6 +48,7 @@
 						"value": "@activity('Read Source table list').output.value",
 						"type": "Expression"
 					},
+					"isSequential": false,
 					"activities": [
 						{
 							"name": "Execute Inner Pipeline",
@@ -99,7 +100,7 @@
 									{
 										"type": "Query",
 										"text": {
-											"value": "INSERT INTO ctrl.audit_log\n(ADF_RUN_ID,TABLE_ID,STAGE,STATUS,START_TIME) VALUES\n('A1',@{item().table_id},'SOURCE_TO_SILVER','IN_PROGRESS',SYSUTCDATETIME())",
+											"value": "INSERT INTO ctrl.audit_log\n(ADF_RUN_ID,TABLE_ID,STAGE,STATUS,START_TIME) VALUES\n('@{pipeline().parameters.adf_run_id}',@{item().table_id},'SOURCE_TO_SILVER','IN_PROGRESS',SYSUTCDATETIME())",
 											"type": "Expression"
 										}
 									}
@@ -135,7 +136,7 @@
 									{
 										"type": "Query",
 										"text": {
-											"value": "INSERT INTO ctrl.audit_log\n(ADF_RUN_ID,TABLE_ID,STAGE,STATUS,START_TIME) VALUES\n('A1',@{item().table_id},'SOURCE_TO_SILVER','IN_PROGRESS',SYSUTCDATETIME())",
+											"value": "UPDATE ctrl.audit_log\nSET STATUS='Failed',\n    end_time=SYSUTCDATETIME()\n    where adf_run_id='@{pipeline().parameters.adf_run_id}'\n    and table_id=@{item().table_id}",
 											"type": "Expression"
 										}
 									}
@@ -151,6 +152,10 @@
 			"source_system": {
 				"type": "string",
 				"defaultValue": "neon_postgres"
+			},
+			"adf_run_id": {
+				"type": "string",
+				"defaultValue": "a2"
 			}
 		},
 		"variables": {
