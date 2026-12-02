@@ -227,7 +227,7 @@
 						{
 							"type": "Query",
 							"text": {
-								"value": "UPDATE ctrl.audit_log\nSET STATUS='Success',\n    end_time=SYSUTCDATETIME,\n    records_written=@{activity('Bronze To Silver').output.record_count}\n    where adf_run_id=@{pipeline().parameters.adf_run_id}\n    and table_id=@{pipeline().parameters.table_id}",
+								"value": "UPDATE ctrl.audit_log\nSET STATUS='Success',\n    end_time=SYSUTCDATETIME,\n    records_written=@{activity('Bronze To Silver').runOutput.record_count}\n    where adf_run_id='@{pipeline().parameters.adf_run_id}'\n    and table_id=@{pipeline().parameters.table_id}",
 								"type": "Expression"
 							}
 						}
@@ -243,7 +243,7 @@
 			},
 			"adf_run_id": {
 				"type": "string",
-				"defaultValue": "a2"
+				"defaultValue": "a3"
 			}
 		},
 		"variables": {
