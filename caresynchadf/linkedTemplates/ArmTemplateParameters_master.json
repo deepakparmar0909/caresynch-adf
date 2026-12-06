@@ -11,15 +11,6 @@
 		"AzureKeyVault1_properties_typeProperties_baseUrl": {
 			"value": "https://caresynchKV.vault.azure.net/"
 		},
-		"LS_PostgreSql_properties_typeProperties_server": {
-			"value": "ep-calm-dawn-bi2qyd7l-pooler.c-5.ap-southeast-1.aws.neon.tech"
-		},
-		"LS_PostgreSql_properties_typeProperties_database": {
-			"value": "neondb"
-		},
-		"LS_PostgreSql_properties_typeProperties_username": {
-			"value": "neondb_owner"
-		},
 		"AzureSqlDatabase1_properties_typeProperties_server": {
 			"value": "caresynch.database.windows.net"
 		},
@@ -31,6 +22,15 @@
 		},
 		"LS_Databricks_properties_typeProperties_existingClusterId": {
 			"value": "1201-120052-wrfvl5nf"
+		},
+		"LS_PostgreSql_properties_typeProperties_server": {
+			"value": "ep-calm-dawn-bi2qyd7l-pooler.c-5.ap-southeast-1.aws.neon.tech"
+		},
+		"LS_PostgreSql_properties_typeProperties_database": {
+			"value": "neondb"
+		},
+		"LS_PostgreSql_properties_typeProperties_username": {
+			"value": "neondb_owner"
 		},
 		"containerUri": {
 			"value": ""

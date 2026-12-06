@@ -15,18 +15,6 @@
 			"type": "string",
 			"defaultValue": "https://caresynchKV.vault.azure.net/"
 		},
-		"LS_PostgreSql_properties_typeProperties_server": {
-			"type": "string",
-			"defaultValue": "ep-calm-dawn-bi2qyd7l-pooler.c-5.ap-southeast-1.aws.neon.tech"
-		},
-		"LS_PostgreSql_properties_typeProperties_database": {
-			"type": "string",
-			"defaultValue": "neondb"
-		},
-		"LS_PostgreSql_properties_typeProperties_username": {
-			"type": "string",
-			"defaultValue": "neondb_owner"
-		},
 		"AzureSqlDatabase1_properties_typeProperties_server": {
 			"type": "string",
 			"defaultValue": "caresynch.database.windows.net"
@@ -42,6 +30,18 @@
 		"LS_Databricks_properties_typeProperties_existingClusterId": {
 			"type": "string",
 			"defaultValue": "1201-120052-wrfvl5nf"
+		},
+		"LS_PostgreSql_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "ep-calm-dawn-bi2qyd7l-pooler.c-5.ap-southeast-1.aws.neon.tech"
+		},
+		"LS_PostgreSql_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "neondb"
+		},
+		"LS_PostgreSql_properties_typeProperties_username": {
+			"type": "string",
+			"defaultValue": "neondb_owner"
 		},
 		"containerUri": {
 			"type": "string",
@@ -76,15 +76,6 @@
 					"AzureKeyVault1_properties_typeProperties_baseUrl": {
 						"value": "[parameters('AzureKeyVault1_properties_typeProperties_baseUrl')]"
 					},
-					"LS_PostgreSql_properties_typeProperties_server": {
-						"value": "[parameters('LS_PostgreSql_properties_typeProperties_server')]"
-					},
-					"LS_PostgreSql_properties_typeProperties_database": {
-						"value": "[parameters('LS_PostgreSql_properties_typeProperties_database')]"
-					},
-					"LS_PostgreSql_properties_typeProperties_username": {
-						"value": "[parameters('LS_PostgreSql_properties_typeProperties_username')]"
-					},
 					"AzureSqlDatabase1_properties_typeProperties_server": {
 						"value": "[parameters('AzureSqlDatabase1_properties_typeProperties_server')]"
 					},
@@ -96,6 +87,15 @@
 					},
 					"LS_Databricks_properties_typeProperties_existingClusterId": {
 						"value": "[parameters('LS_Databricks_properties_typeProperties_existingClusterId')]"
+					},
+					"LS_PostgreSql_properties_typeProperties_server": {
+						"value": "[parameters('LS_PostgreSql_properties_typeProperties_server')]"
+					},
+					"LS_PostgreSql_properties_typeProperties_database": {
+						"value": "[parameters('LS_PostgreSql_properties_typeProperties_database')]"
+					},
+					"LS_PostgreSql_properties_typeProperties_username": {
+						"value": "[parameters('LS_PostgreSql_properties_typeProperties_username')]"
 					}
 				}
 			},
