@@ -143,6 +143,23 @@
 								],
 								"scriptBlockExecutionTimeout": "02:00:00"
 							}
+						},
+						{
+							"name": "Failed pipeline failure inner",
+							"type": "Fail",
+							"dependsOn": [
+								{
+									"activity": "Execute Inner Pipeline",
+									"dependencyConditions": [
+										"Failed"
+									]
+								}
+							],
+							"userProperties": [],
+							"typeProperties": {
+								"message": "Inner Pipeline Fail",
+								"errorCode": "500"
+							}
 						}
 					]
 				}
