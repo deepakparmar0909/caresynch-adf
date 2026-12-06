@@ -1,6 +1,7 @@
 {
 	"name": "pipeline1",
 	"properties": {
+		"description": "This is change",
 		"activities": [
 			{
 				"name": "Read Table Details",
