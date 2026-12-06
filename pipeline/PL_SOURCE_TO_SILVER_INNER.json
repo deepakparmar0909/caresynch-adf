@@ -464,8 +464,7 @@
 				"defaultValue": "1"
 			},
 			"adf_run_id": {
-				"type": "string",
-				"defaultValue": "a7"
+				"type": "string"
 			}
 		},
 		"variables": {
