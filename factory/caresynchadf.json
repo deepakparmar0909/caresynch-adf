@@ -5,6 +5,10 @@
 			"email_recepient": {
 				"type": "string",
 				"value": "deepakparmar0909@gmail.com"
+			},
+			"env": {
+				"type": "string",
+				"value": "DEV"
 			}
 		},
 		"trustModeClaimForMi": {
