@@ -1,6 +1,12 @@
 {
 	"name": "caresynchadf",
 	"properties": {
+		"globalParameters": {
+			"email_recepient": {
+				"type": "string",
+				"value": "deepakparmar0909@gmail.com"
+			}
+		},
 		"trustModeClaimForMi": {
 			"value": "Disabled",
 			"editable": true,
